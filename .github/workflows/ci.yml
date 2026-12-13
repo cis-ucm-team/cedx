@@ -18,7 +18,7 @@ jobs:
         env:
           TITLE: ${{ github.event.pull_request.title }}
         run: |
-          if [[ ! "$TITLE" =~ ^CIS-[0-9]+[[:space:]] ]]; then
+          if [[ ! "$TITLE" =~ ^CIS-[0-9]+([[:space:]]|-) ]]; then
             echo "PR title must start with a Jira key, e.g. 'CIS-50 Booking menu per role'"
             exit 1
           fi
