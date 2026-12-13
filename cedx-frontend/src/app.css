@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=assignment_turned_in,calendar_month,local_library,lock,notifications,palette,person,push_pin,receipt_long,refresh,school,event,menu,menu_open,menu_book,menu_book_outlined,menu_book_rounded,menu_book_sharp,menu_book_two_tone,menu_open_outlined,menu_open_rounded,menu_open_sharp,menu_open_two_tone,down&display=swap");
+@import 'tailwindcss';
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
